@@ -1,0 +1,16 @@
+@font-face { font-family:Boldonse; src:url(boldonse.woff); font-display:swap; ascent-override:100%; descent-override:30%; line-gap-override:0% }
+:root { color-scheme:dark; --display:Bahnschrift, "DIN Alternate", "Segoe UI", system-ui, sans-serif }
+* { box-sizing:border-box }
+body { margin:0; background:#04070A; color:#EEF6FA; font:17px/1.55 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif }
+h1, h2, p, ul, ol { margin:0 } h1 { font:400 clamp(26px, 4vw, 54px)/1.35 Boldonse, var(--display); text-wrap:balance } h2 { font:640 28px/1.2 var(--display); text-wrap:balance }
+a { color:inherit } :focus-visible { outline:2px solid; outline-offset:4px } .muted, nav a, footer { color:#8C9EAA }
+header, main, footer { max-width:1280px; margin-inline:auto; padding-inline:clamp(20px, 4vw, 48px) }
+header { display:flex; justify-content:space-between; align-items:center; padding-block:20px } .name svg { display:block; width:132px; fill:currentColor } nav { display:flex; gap:24px } nav a { text-decoration:none; padding-block:8px } nav a:hover { color:#EEF6FA; text-decoration:underline }
+.hero { position:relative; margin-inline:calc(50% - 50vw); padding:clamp(190px, 30vw, 440px) max(clamp(20px, 4vw, 48px), 50vw - 592px) 72px; overflow:hidden } .hero canvas { position:absolute; inset:0; width:100%; height:100%; pointer-events:none } .hero > div { position:relative; transition:opacity .9s } .hero p { max-width:56ch; margin-top:14px }
+.pause { position:absolute; inset:0 24px auto auto; min-height:40px; background:none; border:0; color:#8C9EAA; font:inherit; font-size:15px; cursor:pointer } .pause:hover { color:#EEF6FA } .intro .hero > div, .intro header { opacity:0 }
+section { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:32px 56px; align-items:center; padding-block:56px } section div > p { margin-top:12px; color:#B7C6CF } section img { width:100%; height:auto; border:1px solid rgba(190,220,240,.16); border-radius:3px }
+.how { align-items:start } .how ul { padding-inline-start:20px; display:grid; gap:10px } .how p { grid-column:2 }
+article { max-width:68ch; padding-block:40px 64px } article h1 { font-size:clamp(22px, 2.6vw, 34px); margin-bottom:24px } article h2 { font-size:21px; margin-top:32px } article p, article ul, article ol { margin-top:10px } article li + li { margin-top:8px }
+footer { font-size:14px; padding-block:32px 56px } footer p { max-width:84ch }
+@media (max-width:800px) { section { grid-template-columns:minmax(0,1fr); padding-block:36px } .how p { grid-column:1 } }
+@media (prefers-reduced-motion:reduce) { .hero > div { transition:none } }
