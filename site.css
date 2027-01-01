@@ -11,6 +11,11 @@ header { display:flex; justify-content:space-between; align-items:center; paddin
 section { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:32px 56px; align-items:center; padding-block:56px } section div > p { margin-top:12px; color:#B7C6CF } section img { width:100%; height:auto; border:1px solid rgba(190,220,240,.16); border-radius:3px }
 .how { align-items:start } .how ul { padding-inline-start:20px; display:grid; gap:10px } .how p { grid-column:2 }
 article { max-width:68ch; padding-block:40px 64px } article h1 { font-size:clamp(22px, 2.6vw, 34px); margin-bottom:24px } article h2 { font-size:21px; margin-top:32px } article p, article ul, article ol { margin-top:10px } article li + li { margin-top:8px }
+.top { padding-block:48px 24px } .top p { max-width:64ch; margin-top:18px } .top + section { padding-top:24px }
+.mock { background:#0A1014; border:1px solid rgba(190,220,240,.16); border-radius:3px; padding:clamp(20px, 3vw, 36px); min-width:0 } .mock h3 { margin:0; font:640 22px/1.2 var(--display) } .mock p { margin-top:12px; max-width:56ch; color:#B7C6CF }
+.mock .acts { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px } .acts span { padding:10px 16px; border:1px solid rgba(190,220,240,.4); border-radius:2px; color:#EEF6FA; font-weight:600 } .acts .go { background:#EEF6FA; color:#04070A }
+.flow { display:grid; gap:18px; padding-inline-start:24px; color:#B7C6CF } .flow b { display:block; color:#EEF6FA }
+table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums } caption { text-align:start; font:640 22px/1.2 var(--display); padding-bottom:14px } th, td { text-align:start; padding:10px 12px 10px 0; border-top:1px solid rgba(190,220,240,.12); vertical-align:top } td { color:#B7C6CF } thead th { border:0; color:#8C9EAA; font-weight:400; font-size:15px } tbody th { font-weight:600 }
 footer { font-size:14px; padding-block:32px 56px } footer p { max-width:84ch }
 @media (max-width:800px) { section { grid-template-columns:minmax(0,1fr); padding-block:36px } .how p { grid-column:1 } }
 @media (prefers-reduced-motion:reduce) { .hero > div { transition:none } }
